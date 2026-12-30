@@ -3,7 +3,7 @@ import { extname, join, relative } from "node:path";
 
 const SKIP_FOLDERS = new Set(["node_modules", ".git", "dist", "build", "coverage", ".next"]);
 const EXTENSIONS = new Set([".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs", ".vue", ".svelte"]);
-const BUILT_IN_KEYS = new Set(["NODE_ENV", "MODE", "DEV", "PROD", "BASE_URL", "SSR"]);
+export const BUILT_IN_KEYS = new Set(["NODE_ENV", "MODE", "DEV", "PROD", "BASE_URL", "SSR"]);
 
 // Dynamic keys like process.env[name] can't be detected.
 const DOT_KEY = /\b(?:process|import\.meta)\.env\.([A-Za-z_$][\w$]*)/g;
