@@ -1,0 +1,12 @@
+node_modules/
+dist/
+
+# Real env files hold secrets; .env.example does not
+.env
+.env.*
+!.env.example
+
+# Test fixtures need real .env files and node_modules folders
+!test/fixtures/**/.env
+!test/fixtures/**/.env.*
+!test/fixtures/**/node_modules/
