@@ -1,6 +1,23 @@
 {
   "name": "env-gaps",
   "version": "0.1.0",
+  "description": "Finds gaps between the env keys your code uses, your .env.example and your .env.",
+  "keywords": [
+    "env",
+    "dotenv",
+    "env-example",
+    "environment-variables",
+    "cli",
+    "lint"
+  ],
+  "author": "Kushal Reddy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ARECUSX0/env-gaps.git"
+  },
+  "homepage": "https://github.com/ARECUSX0/env-gaps#readme",
+  "bugs": "https://github.com/ARECUSX0/env-gaps/issues",
   "type": "module",
   "bin": {
     "env-gaps": "dist/cli.js"
@@ -11,12 +28,12 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/cli.js",
+    "prepublishOnly": "npm test",
     "test": "npm run build && node --test test/scan.test.js test/envfile.test.js test/compare.test.js test/cli.test.js test/cli-flags.test.js"
   },
   "engines": {
     "node": ">=20.12"
   },
-  "license": "MIT",
   "devDependencies": {
     "@types/node": "^20.19.43",
     "typescript": "^7.1.2"
