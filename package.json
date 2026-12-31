@@ -11,7 +11,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/cli.js",
-    "test": "npm run build && node --test test/scan.test.js test/envfile.test.js test/compare.test.js"
+    "test": "npm run build && node --test test/scan.test.js test/envfile.test.js test/compare.test.js test/cli.test.js"
   },
   "engines": {
     "node": ">=20.12"
